@@ -44,32 +44,44 @@
 
 ## 🎬 实拍对比案例：修改前 vs. 修改后
 
-以下两组对比均以经典公开顶会论文真实制作 `.pptx`，并直接经由本仓库自带的 [`ooxml_audit.py`](skills/academic-ppt-craft/scripts/ooxml_audit.py) + **macOS 原生 Microsoft PowerPoint**（[`export_ppt_pdf.applescript`](skills/academic-ppt-craft/scripts/export_ppt_pdf.applescript) + [`render_pdf_slides.swift`](skills/academic-ppt-craft/scripts/render_pdf_slides.swift)）导出 2× Retina 实拍渲染图：
+### `academic-ppt-craft` · 真实博士资格考试 PPT 迭代实拍（v1 AI 初版 → 终版）
 
-### 案例 1：`academic-ppt-craft` — 个人答辩 / 顶会 Oral 场景（LoRA, ICLR 2022）
+以下三组均取自**真实博士资格考试汇报 PPT 的迭代历程**（已仅保留公开基准与文献综述页），经由原生 OOXML 修补 + [`ooxml_audit.py`](skills/academic-ppt-craft/scripts/ooxml_audit.py) + **macOS 原生 Microsoft PowerPoint**（[`export_ppt_pdf.applescript`](skills/academic-ppt-craft/scripts/export_ppt_pdf.applescript) + [`render_pdf_slides.swift`](skills/academic-ppt-craft/scripts/render_pdf_slides.swift)）逐页视觉闭环打磨：
 
-<img src="assets/case_01_defense_before_after.png" alt="Case 1: academic-ppt-craft Before vs After (LoRA ICLR 2022)" width="100%" />
+#### 案例 1：空洞圆角卡片 & 孤字折行 → 机构原母版 + 3 篇顶刊实证原图
+
+<img src="assets/case_01_real_challenges.png" alt="Real Case 1: Empty rounded cards to institutional template with top-venue figures" width="100%" />
 
 **🎙️ 同页演讲者备注（PowerPoint 原生 Presenter View）修改前后对比：**
 
 <table>
   <thead>
     <tr>
-      <th width="46%">❌ 修改前（普通 AI 讲稿：报菜名 + 方位词 + 生硬念表）</th>
-      <th width="54%">✅ 修改后（本技能原生写入 <code>notesSlide</code> · 实测 35 秒人话口播）</th>
+      <th width="46%">❌ 修改前（普通 AI 讲稿：报菜名 + 方位词 + 生硬念基准名）</th>
+      <th width="54%">✅ 修改后（本技能原生写入 <code>notesSlide</code> · 实测 60 秒人话口播）</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>“如左表所示，GPT-3 175B 全量微调需要训练 175,255.8M 参数，在 WikiSQL 上达到 73.8%，在 MNLI-m 上达到 89.5%，在 SAMSum 上 ROUGE 为 52.0/28.0/44.5；BitFit 参数 14.2M 得 71.3/91.0……而如右框所示，我们通过 ΔW=BA 矩阵相加实现高效部署……”</td>
-      <td>“回到最核心的问题：在大模型上只微调万分之零点三的参数，性能会不会掉？我们在千亿规模模型上对比了全量微调、前缀微调和适配层等主流路线。结果很明确：低秩适配只需要更新不到五百万参数，就把推理和摘要任务的表现同时推到全场最高，比全量微调还要高出两个多百分点。更关键的是，上线部署前可以直接把低秩增量合并回原权重，完全不会像传统适配层那样拖慢线上推理速度。”</td>
+      <td>“如左图 ClinicalBench 所示，大模型 F1 只有 5%–36%，传统模型 64%–71%；如中图 HealthBench Hard 所示，o3 只有 0.32，GPT-4o 只有 0.00，这并不意味着大模型具备推理能力；如右图 MedAgentBench 所示，Easy 1 步、Medium 2 步、Hard ≥3 步降到 18%–33%……”</td>
+      <td>“这后三个环节对应着三层递进挑战。第一，患者状态理解不足。大模型基于自然语言预训练，归纳偏置与高维时序的电子病历存在差异，难以充分建模病情变化。在临床预测基准上，大模型直接预测大幅落后于传统专业模型。第二，专业推理策略学习与持续演化不足。面对复杂开放的临床难题，前沿模型得分依然很低。第三，长程工具调用不足。多步依赖下一步出错就会影响后续求解，当任务达到三步及以上时，工具调用成功率会从 87% 以上骤降到 18% 到 33%。”</td>
     </tr>
   </tbody>
 </table>
 
-### 案例 2：`research-survey-slides` — 每周博士组会论文串讲场景（DeepSeekMath / GRPO）
+#### 案例 2：盲写坐标文字压盖穿框 → PowerPoint 视觉闭环精修 + 统一 `[1]–[6]` 矩阵
 
-<img src="assets/case_02_survey_before_after.png" alt="Case 2: research-survey-slides Before vs After (DeepSeekMath GRPO)" width="100%" />
+<img src="assets/case_02_real_overlap_fix.png" alt="Real Case 2: Text overlap and box overflow fixed via native PowerPoint visual loop" width="100%" />
+
+#### 案例 3：油腻 AI 漫画 & 散乱圆角框 → 学术扁平矢量插图 + 迭代闭环流程
+
+<img src="assets/case_03_real_motivation.png" alt="Real Case 3: Generic AI comic replaced with flat academic vector clinical loop" width="100%" />
+
+---
+
+### `research-survey-slides` · 博士组会论文串讲实拍范例（DeepSeekMath / GRPO）
+
+<img src="assets/case_04_survey_grpo.png" alt="Case 4: research-survey-slides Before vs After (DeepSeekMath GRPO)" width="100%" />
 
 ---
 
@@ -220,8 +232,10 @@ academic-ppt-skills/
 ├── assets/
 │   ├── banner.svg                                # 暗色学术风 SVG Banner
 │   ├── logo.svg
-│   ├── case_01_defense_before_after.png          # 案例 1：答辩/Oral 实拍 Before vs. After
-│   └── case_02_survey_before_after.png           # 案例 2：组会串讲实拍 Before vs. After
+│   ├── case_01_real_challenges.png               # 真实案例 1：三大挑战（空洞卡片 → 顶刊实证）
+│   ├── case_02_real_overlap_fix.png              # 真实案例 2：压盖翻车 → 视觉闭环精修矩阵
+│   ├── case_03_real_motivation.png               # 真实案例 3：AI 漫画 → 学术扁平矢量闭环
+│   └── case_04_survey_grpo.png                   # 组会案例：DeepSeekMath / GRPO 算例教学
 └── skills/
     ├── academic-ppt-craft/                       # 本人研究成果汇报 & 答辩技能
     │   ├── SKILL.md
