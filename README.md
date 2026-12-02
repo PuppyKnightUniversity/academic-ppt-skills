@@ -15,6 +15,7 @@
 </p>
 
 <p>
+  <a href="#-实拍对比案例修改前-vs-修改后">实拍对比</a> ·
   <a href="#-为什么需要这套技能">痛点对比</a> ·
   <a href="#-一键安装">一键安装</a> ·
   <a href="#-两套技能清晰分工">双技能分工</a> ·
@@ -38,6 +39,37 @@
 | **学术规范漏洞百出**：引用格式混用、内部缩写满屏、实验堆 4 页小数流水账 | 全套统一 **`[1][2]` 原文核验引用**、去内部缩写、**每项工作 ≤2 页结论先行实验**、零模板残留自动审计 |
 | **多篇论文调研成“报流水账”**：硬编算法继承关系、公式算例听众一头雾水 | **按条件变化串联多篇论文**、单变量控制算例教学、正文讲通则+图内红注讲特例、**听众盲读核查法（Reader Check）** |
 | **讲稿像机器人念摘要**：疯狂“报菜名”、口播未定义符号 `ΔH` 和“左图右图”、严重超时 | **先顺稿再原生写入 `notesSlide*.xml`**；零报菜名、零方位词、零电报句，按**真实试讲语速校准**并留足 1–1.5 分钟缓冲 |
+
+---
+
+## 🎬 实拍对比案例：修改前 vs. 修改后
+
+以下两组对比均以经典公开顶会论文真实制作 `.pptx`，并直接经由本仓库自带的 [`ooxml_audit.py`](skills/academic-ppt-craft/scripts/ooxml_audit.py) + **macOS 原生 Microsoft PowerPoint**（[`export_ppt_pdf.applescript`](skills/academic-ppt-craft/scripts/export_ppt_pdf.applescript) + [`render_pdf_slides.swift`](skills/academic-ppt-craft/scripts/render_pdf_slides.swift)）导出 2× Retina 实拍渲染图：
+
+### 案例 1：`academic-ppt-craft` — 个人答辩 / 顶会 Oral 场景（LoRA, ICLR 2022）
+
+<img src="assets/case_01_defense_before_after.png" alt="Case 1: academic-ppt-craft Before vs After (LoRA ICLR 2022)" width="100%" />
+
+**🎙️ 同页演讲者备注（PowerPoint 原生 Presenter View）修改前后对比：**
+
+<table>
+  <thead>
+    <tr>
+      <th width="46%">❌ 修改前（普通 AI 讲稿：报菜名 + 方位词 + 生硬念表）</th>
+      <th width="54%">✅ 修改后（本技能原生写入 <code>notesSlide</code> · 实测 35 秒人话口播）</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>“如左表所示，GPT-3 175B 全量微调需要训练 175,255.8M 参数，在 WikiSQL 上达到 73.8%，在 MNLI-m 上达到 89.5%，在 SAMSum 上 ROUGE 为 52.0/28.0/44.5；BitFit 参数 14.2M 得 71.3/91.0……而如右框所示，我们通过 ΔW=BA 矩阵相加实现高效部署……”</td>
+      <td>“回到最核心的问题：在大模型上只微调万分之零点三的参数，性能会不会掉？我们在千亿规模模型上对比了全量微调、前缀微调和适配层等主流路线。结果很明确：低秩适配只需要更新不到五百万参数，就把推理和摘要任务的表现同时推到全场最高，比全量微调还要高出两个多百分点。更关键的是，上线部署前可以直接把低秩增量合并回原权重，完全不会像传统适配层那样拖慢线上推理速度。”</td>
+    </tr>
+  </tbody>
+</table>
+
+### 案例 2：`research-survey-slides` — 每周博士组会论文串讲场景（DeepSeekMath / GRPO）
+
+<img src="assets/case_02_survey_before_after.png" alt="Case 2: research-survey-slides Before vs After (DeepSeekMath GRPO)" width="100%" />
 
 ---
 
@@ -187,7 +219,9 @@ academic-ppt-skills/
 ├── install.sh                                    # 跨 Agent 一键安装脚本
 ├── assets/
 │   ├── banner.svg                                # 暗色学术风 SVG Banner
-│   └── logo.svg
+│   ├── logo.svg
+│   ├── case_01_defense_before_after.png          # 案例 1：答辩/Oral 实拍 Before vs. After
+│   └── case_02_survey_before_after.png           # 案例 2：组会串讲实拍 Before vs. After
 └── skills/
     ├── academic-ppt-craft/                       # 本人研究成果汇报 & 答辩技能
     │   ├── SKILL.md
