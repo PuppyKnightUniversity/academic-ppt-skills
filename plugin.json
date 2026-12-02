@@ -1,0 +1,13 @@
+{
+  "name": "academic-ppt-skills",
+  "displayName": "Academic PPT Skills",
+  "version": "1.0.0",
+  "description": "Two complementary publication-grade academic PPTX & speaker-script skills for AI agents: own-research defenses/oral talks (academic-ppt-craft) and multi-paper literature surveys/group meetings (research-survey-slides).",
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/PuppyKnightUniversity/academic-ppt-skills",
+  "suggestedPrompts": [
+    "基于我的学校模板和论文 PDF，制作一份 15 分钟博士资格考试答辩 PPT 和计时讲稿",
+    "把这 4 篇论文串成一份周六博士组会的系统研究调研 PPT，带 Takeaway、算例和 Waiting & Thinking",
+    "检查并优化我这份学术 PPT 的引用统一性、视觉去 AI 味和演讲者备注"
+  ]
+}

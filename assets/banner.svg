@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Academic PPT Skills Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#1A1026"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="50%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="cardGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95"/>
+    </linearGradient>
+    <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Rounded canvas -->
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+
+  <!-- Smooth radial ambient glows -->
+  <circle cx="150" cy="40" r="240" fill="url(#glowRed)"/>
+  <circle cx="1040" cy="270" r="270" fill="url(#glowBlue)"/>
+
+  <!-- Left Accent Spine -->
+  <rect x="52" y="54" width="6" height="212" rx="3" fill="url(#accent)"/>
+
+  <!-- Eyebrow Pill -->
+  <rect x="80" y="54" width="376" height="30" rx="15" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+  <circle cx="98" cy="69" r="4.5" fill="#F43F5E"/>
+  <text x="112" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#CBD5E1" letter-spacing="0.8">AGENT SKILLS · PUBLICATION-GRADE SLIDES</text>
+
+  <!-- Main Title -->
+  <text x="80" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">Academic PPT Skills</text>
+
+  <!-- Subtitle -->
+  <text x="80" y="182" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="500" fill="#94A3B8">拒绝 AI 廉价模板感 · 专为顶会答辩与博士组会打造的 PPT 与讲稿工程技能包</text>
+
+  <!-- Feature Chips -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="13.5" font-weight="600">
+    <rect x="80" y="212" width="156" height="36" rx="8" fill="#1E293B" stroke="#E11D48" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="158" y="235" text-anchor="middle" fill="#FDA4AF">OOXML 模板无损修补</text>
+
+    <rect x="248" y="212" width="164" height="36" rx="8" fill="#1E293B" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="330" y="235" text-anchor="middle" fill="#93C5FD">PowerPoint 视觉闭环</text>
+
+    <rect x="424" y="212" width="152" height="36" rx="8" fill="#1E293B" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="500" y="235" text-anchor="middle" fill="#6EE7B7">听众盲读自查法</text>
+
+    <rect x="588" y="212" width="156" height="36" rx="8" fill="#1E293B" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="666" y="235" text-anchor="middle" fill="#FDE68A">人话实测计时讲稿</text>
+  </g>
+
+  <!-- Right Stylized Academic Slide Preview Card -->
+  <g transform="translate(806, 46)">
+    <!-- Back shadow slide -->
+    <rect x="22" y="18" width="320" height="202" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1" opacity="0.7"/>
+    <!-- Front slide -->
+    <rect x="0" y="0" width="320" height="202" rx="12" fill="url(#cardGlow)" stroke="#475569" stroke-width="1.2"/>
+    <!-- Left sidebar rail -->
+    <rect x="0" y="0" width="52" height="202" rx="12" fill="#1E293B"/>
+    <rect x="40" y="0" width="12" height="202" fill="#1E293B"/>
+    <circle cx="26" cy="28" r="11" fill="none" stroke="#F43F5E" stroke-width="2"/>
+    <circle cx="26" cy="28" r="4" fill="#F43F5E"/>
+    <rect x="12" y="64" width="28" height="5" rx="2.5" fill="#F43F5E"/>
+    <rect x="12" y="82" width="24" height="4" rx="2" fill="#475569"/>
+    <rect x="12" y="98" width="26" height="4" rx="2" fill="#475569"/>
+
+    <!-- Top title bar -->
+    <rect x="66" y="16" width="6" height="18" rx="1.5" fill="#E11D48"/>
+    <rect x="78" y="19" width="136" height="11" rx="3" fill="#F8FAFC"/>
+    <!-- Takeaway banner -->
+    <rect x="66" y="44" width="238" height="22" rx="3" fill="#0F172A" stroke="#60A5FA" stroke-width="1.2"/>
+    <rect x="76" y="52" width="142" height="6" rx="2" fill="#CBD5E1"/>
+    <rect x="224" y="52" width="66" height="6" rx="2" fill="#F43F5E"/>
+
+    <!-- Left academic plot mockup -->
+    <rect x="66" y="76" width="122" height="86" rx="4" fill="#0B1120" stroke="#334155" stroke-width="1"/>
+    <polyline points="78,148 102,134 126,120 152,100 176,88" fill="none" stroke="#F43F5E" stroke-width="2.5" stroke-linecap="round"/>
+    <polyline points="78,150 102,146 126,142 152,136 176,133" fill="none" stroke="#60A5FA" stroke-width="2" stroke-dasharray="4 3"/>
+    <rect x="136" y="82" width="46" height="26" rx="2" fill="none" stroke="#F43F5E" stroke-width="1.2"/>
+
+    <!-- Right structured cards -->
+    <rect x="198" y="76" width="106" height="38" rx="4" fill="#1E293B" stroke="#475569" stroke-dasharray="3 2" stroke-width="1"/>
+    <rect x="206" y="85" width="44" height="5" rx="2" fill="#F43F5E"/>
+    <rect x="206" y="96" width="84" height="4" rx="2" fill="#94A3B8"/>
+    <rect x="206" y="104" width="68" height="4" rx="2" fill="#64748B"/>
+
+    <!-- Authentic flat sky-blue academic highlight box -->
+    <rect x="198" y="122" width="106" height="40" rx="2" fill="#93C5FD" fill-opacity="0.22" stroke="#60A5FA" stroke-opacity="0.4" stroke-width="1"/>
+    <rect x="206" y="132" width="52" height="5" rx="2" fill="#93C5FD"/>
+    <rect x="206" y="143" width="82" height="4" rx="2" fill="#E2E8F0"/>
+    <rect x="206" y="151" width="64" height="4" rx="2" fill="#CBD5E1"/>
+
+    <!-- Unified [1][2] citation footer -->
+    <rect x="66" y="176" width="210" height="4" rx="2" fill="#475569"/>
+    <rect x="66" y="185" width="154" height="3.5" rx="1.5" fill="#334155"/>
+
+    <!-- Pass badge -->
+    <rect x="210" y="190" width="120" height="26" rx="13" fill="#065F46" stroke="#34D399" stroke-width="1.2"/>
+    <text x="270" y="207" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#ECFDF5">✓ AUDIT PASSED</text>
+  </g>
+</svg>
