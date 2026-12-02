@@ -79,12 +79,6 @@
 
 ---
 
-### `research-survey-slides` · 博士组会论文串讲实拍范例（DeepSeekMath / GRPO）
-
-<img src="assets/case_04_survey_grpo.png" alt="Case 4: research-survey-slides Before vs After (DeepSeekMath GRPO)" width="100%" />
-
----
-
 ## ⚡ 一键安装
 
 支持 **Antigravity**、**Claude Code**、**Codex**、**Cursor** 及任何遵循 `SKILL.md` 规范的 AI 编程/办公 Agent。
@@ -234,8 +228,7 @@ academic-ppt-skills/
 │   ├── logo.svg
 │   ├── case_01_real_challenges.png               # 真实案例 1：三大挑战（空洞卡片 → 顶刊实证）
 │   ├── case_02_real_overlap_fix.png              # 真实案例 2：压盖翻车 → 视觉闭环精修矩阵
-│   ├── case_03_real_motivation.png               # 真实案例 3：AI 漫画 → 学术扁平矢量闭环
-│   └── case_04_survey_grpo.png                   # 组会案例：DeepSeekMath / GRPO 算例教学
+│   └── case_03_real_motivation.png               # 真实案例 3：AI 漫画 → 学术扁平矢量闭环
 └── skills/
     ├── academic-ppt-craft/                       # 本人研究成果汇报 & 答辩技能
     │   ├── SKILL.md
